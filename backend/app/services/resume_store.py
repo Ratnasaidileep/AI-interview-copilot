@@ -1,0 +1,1 @@
+latest_resume_text = ""
